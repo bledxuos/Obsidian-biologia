@@ -1,7 +1,7 @@
 Son **los elementos atómicos más abundantes** que hay en la naturaleza (siendo esa también su organización). Este tipo de elementos se forman para tener una mayor facilidad de construir más biocompuestos, como los hidrocarburos. 
 Los bioelementos más abundantes son: Carbono, Hidrógeno, Oxígeno, Nitrógeno, Fósforo y Azufre. Estos elementos son conocidos como CHONPS, los cuales son los más comunes de ver en la naturaleza.
-	2. Después del CHONPS, le siguen otros elementos como: Ca, Cl, K, Na, Mg y Fe, que son elementos indispensables que podemos ver en organismos vivos (como humanos o animales) o en ríos…
-	3. Luego hay otros elementos: Br, Co, Zn, I, Cu y Al, que pueden faltar en algunos organismos vivos. 
+1. Después del CHONPS, le siguen otros elementos como: Ca, Cl, K, Na, Mg y Fe, que son elementos indispensables que podemos ver en organismos vivos (como humanos o animales) o en ríos…
+2. Luego hay otros elementos: Br, Co, Zn, I, Cu y Al, que pueden faltar en algunos organismos vivos. 
 	    Y por último están los oligoelementos: Co, Li, V, Mn, B, Ni, Mo, Sn, As, Se, F y Si. Los cuales están en muy, muy pequeña proporción.
 
 Las biomoléculas son la *unión de diferentes bioelementos* (los ya mencionados), que usualmente suelen estar conformados por *varias cadenas de carbono*. Su importancia radica en que con las biomoléculas se pueden almacenar cosas, hacer procesos digestivos, reproducirse o regular procesos internos, siendo vital para los seres vivos, pero necesitando de energía para poder llevar a cabo dichos procesos (en la mayoría de los casos).
