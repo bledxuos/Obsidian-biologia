@@ -9,6 +9,7 @@ Las biomoléculas son la *unión de diferentes bioelementos* (los ya mencionados
 ---
 # El carbono
 #base #Organica #C
+
 El carbono es la estructura de todo organismo vivo, donde la química orgánica se basa en los compuestos que poseen carbono, mientras que la química inorgánica no.
 Resumidamente, el carbono es el ladrillo de una casa.
 
