@@ -97,7 +97,7 @@ La forma en que se clasifican y diferencian los plastidios es por medio de su: f
 Similares a las mitocondrias, usan energía química para producir la energía respectiva y oxígeno, **necesitando dióxido de carbono, agua y energía solar** (captada por la membrana de los [^8]tilacoides); dentro del estroma sucede la transformación de la energía química. 
 Los cloroplastos a su vez tienen pigmentos de clorofila que permiten la formación de la fotosíntesis.
 
-Estos tienen unos pigmentos fotosintéticos que son vítales para la fotosíntesis que son: Clo  
+Estos tienen unos pigmentos fotosintéticos que son vítales para la fotosíntesis que son: Clorofíla y ca  
 Por último, sirven como un almacén, guardando los productos de la fotosíntesis, como el almidón, y de paso participan en la formación de lípidos y aminoácidos.
 
 
