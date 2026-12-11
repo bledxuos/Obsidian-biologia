@@ -22,8 +22,8 @@ Si se tiene una sola línea de carbonos, se le denominará "monómero":
 Estos son las biomoléculas que tienen CHO, las cuales son las fuentes de [^1]energía rápidas que usa la célula. Al tener solo *una unidad* de dicha biomolécula se le denomina *monosacárido*; si hay 2, *disacárido*; si hay de 3 a 8, *oligosacárido*, o si hay más de 9, *polisacárido*.
 - Monosacárido: Se tienen 3 tipos (principales), los cuales son: Glucosa, Galactosa y Fructosa. Donde cada uno tiene casi que la misma estructura, pero cambian en su cantidad de carbonos (Fructosa 5, Glucosa y Galactosa 6) o en la posición de sus bioelementos:
   ![[Monosacaridos]]
-	- Disacárido: Es la unión de dos monosacáridos por medio de un enlace glicosídico:
-	  ![[Disacaridos]]
+- Disacárido: Es la unión de dos monosacáridos por medio de un enlace glicosídico:
+	![[Disacaridos]]
 	   En todas las reacciones se produce agua.
 Respecto a los enlaces formados, es *necesario de energía* para poder formar dichos enlaces, lo que es conocido como *anabolismo*, mientras que si se *rompe, se libera energía* y se conoce como *catabolismo*, y todos los *carbohidratos que se consumen* son *catalizados*.
 ### Lípidos
