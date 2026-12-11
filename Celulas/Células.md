@@ -47,7 +47,7 @@ Hay diferentes formas de entrar y salir de la célula:
 Estando dentro de la membrana plasmática y su envoltura nuclear, se compone de orgánulos suspendidos en el citosol, un medio gelatinoso, el citoesqueleto y varias sustancias químicas. Sostiene los organelos de la célula. 
 #### Citoesqueleto
 Es una red de filamentos y túbulos de proteínas que se extiende por todo el citoplasma, es decir, son los que agarran los organelos de la célula; también le da forma, soporte y movimiento a la célula.
-	 Microfilamentos: estando al exterior de la célula, la ayudan a agarrar.
+- Microfilamentos: estando al exterior de la célula, la ayudan a agarrar.
 #### Núcleo 
 Es el que contiene el ADN celular, dirige la síntesis de ribosomas y proteínas, además de que es vital para la reproducción celular.
 #### Ribosomas
