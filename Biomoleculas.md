@@ -36,7 +36,7 @@ Se tienen diferentes grupos de lípidos, los cuales son:
   ![[Fosfolípido|166]]
 - Triglicéridos: Son la unión de 3 ácidos grasos + 1 glicerol:
   ![[Trigilceridos]]
-	- Esteroles: Estos no tienen un ácido o un glicerol, están también dentro de la membrana celular, dándole rigidez, o pueden formar hormonas esteroideas como: cortisol, testosterona o [^2]estrógenos.
+  - Esteroles: Estos no tienen un ácido o un glicerol, están también dentro de la membrana celular, dándole rigidez, o pueden formar hormonas esteroideas como: cortisol, testosterona o [^2]estrógenos.
 ### Proteínas
 
 Las proteínas son las máquinas funcionales del cuerpo humano; se encargan de formar las enzimas, vitaminas, del movimiento muscular, funcionan como anticuerpos del sistema inmunológico, dan elasticidad a los tejidos, sirven como transportadores o coordinan los procesos por medio de señales químicas o con hormonas.
