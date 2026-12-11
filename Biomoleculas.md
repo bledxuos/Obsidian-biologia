@@ -35,7 +35,7 @@ Se tienen diferentes grupos de lípidos, los cuales son:
 - Ácidos grasos: Estos pueden tener las dichosas cadenas de 4 a +24 carbonos; cuando tienen fósforo en su cadena se les conoce como fosfolípidos, los cuales son los únicos que pueden tener una bicapa lipídica, que en un medio acuoso no permite el paso del agua y que con dicha capa forman las membranas celulares:
   ![[Fosfolípido|166]]
 - Triglicéridos: Son la unión de 3 ácidos grasos + 1 glicerol:
-	     ![[Trigilceridos]]
+  ![[Trigilceridos]]
 	- Esteroles: Estos no tienen un ácido o un glicerol, están también dentro de la membrana celular, dándole rigidez, o pueden formar hormonas esteroideas como: cortisol, testosterona o [^2]estrógenos.
 ### Proteínas
 
