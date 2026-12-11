@@ -99,7 +99,7 @@ Los cloroplastos a su vez tienen pigmentos de clorofila que permiten la formaci�
 
 Estos tienen unos pigmentos fotosintéticos que son vítales para la fotosíntesis que son: *clorofila y carotenoides*. La clorofila tiene una [^10]estructura porfirinica que es parecida al de la hemoglobina, sin embargo la clorofila tiene un átomo de magnesio (Mg) en vez de uno de hierro, suelen tener una organización monomolecular en las membranas de las tilacoides.
 Por último, sirven como un almacén, guardando los productos de la fotosíntesis, como el almidón, y de paso participan en la formación de lípidos y aminoácidos.
-Por su lado, los carotenoides 
+Por su lado, los carotenoides son hidr
 
 
 ##### Amiloplasto
