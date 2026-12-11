@@ -53,7 +53,7 @@ Es el que contiene el ADN celular, dirige la síntesis de ribosomas y proteínas
 #### Ribosomas
 Estando pegado al R.E. Rugoso (literalmente), se encarga de traducir los ARN mensajeros a proteínas (las que nacen de los aminoácidos), dejando la cadena de aminoácidos unidos por enlaces peptídicos, que los *manda al retículo endoplasmático rugoso* para convertirlos así en proteínas.
 #### Aparato de Golgi
-Ayuda a clasificar, modificar, envolver y transportar las proteínas y productos del R.E. liso. Cuando se empaquetan y salen del aparato se verán en bolitas pequeñas secretadas por el aparato de Golgi; en otras palabras, es el que clasifica las cosas y las empaca.
+Ayuda a **clasificar, modificar, envolver y transportar las proteínas y productos del R.E. liso**. Cuando se empaquetan y salen del aparato se verán en bolitas pequeñas secretadas por el aparato de Golgi; en otras palabras, es el que clasifica las cosas y las empaca.
 Este organelo es importante ya que sin él, las células no podrían digerir los alimentos o tampoco habría defensas por la falta de los lisosomas, puesto que también produce lisosomas; tampoco habría fuerza o energía para tu cuerpo.
 #### Lisosomas
 Siendo el estómago de la célula, ayudan a digerir las sustancias que entran a la célula, digieren células enteras (autólisis), ayudan a digerir los orgánulos deteriorados de la célula (autofagia) y digestión extracelular.
