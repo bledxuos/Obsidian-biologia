@@ -32,8 +32,9 @@ Son una cadena de 4 a +24 carbonos con la característica que al inicio o final 
 ![[Ácido carboxílico|93]]
 Los lípidos solubilizan las grasas, almacenan la energía, forman la membrana celular o diferentes capas lipídicas, como la lipídica o el tejido adiposo, que protege de los golpes o funciona como aislante térmico; conforman a las hormonas y son vitales para la formación de diferentes productos, como la mantequilla. Puesto que 1 g de grasa lipídica da 6 veces más energía que un solo gramo de glucógeno. 
 Se tienen diferentes grupos de lípidos, los cuales son:
-- Ácidos grasos: Estos pueden tener las dichosas cadenas de 4 a +24 carbonos; cuando tienen fósforo en su cadena se les conoce como fosfolípidos, los cuales son los únicos que pueden tener una bicapa lipídica, que en un medio acuoso no permite el paso del agua y que con dicha capa forman las membranas celulares:![[Fosfolípido|166]]
-	   - Triglicéridos: Son la unión de 3 ácidos grasos + 1 glicerol:
+- Ácidos grasos: Estos pueden tener las dichosas cadenas de 4 a +24 carbonos; cuando tienen fósforo en su cadena se les conoce como fosfolípidos, los cuales son los únicos que pueden tener una bicapa lipídica, que en un medio acuoso no permite el paso del agua y que con dicha capa forman las membranas celulares:
+  ![[Fosfolípido|166]]
+- Triglicéridos: Son la unión de 3 ácidos grasos + 1 glicerol:
 	     ![[Trigilceridos]]
 	- Esteroles: Estos no tienen un ácido o un glicerol, están también dentro de la membrana celular, dándole rigidez, o pueden formar hormonas esteroideas como: cortisol, testosterona o [^2]estrógenos.
 ### Proteínas
