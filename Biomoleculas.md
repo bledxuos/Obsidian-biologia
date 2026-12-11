@@ -23,7 +23,7 @@ Estos son las biomoléculas que tienen CHO, las cuales son las fuentes de [^1]en
 - Monosacárido: Se tienen 3 tipos (principales), los cuales son: Glucosa, Galactosa y Fructosa. Donde cada uno tiene casi que la misma estructura, pero cambian en su cantidad de carbonos (Fructosa 5, Glucosa y Galactosa 6) o en la posición de sus bioelementos:
   ![[Monosacaridos]]
 - Disacárido: Es la unión de dos monosacáridos por medio de un enlace glicosídico:
-![[Disacaridos]]
+  ![[Disacaridos]]
 En todas las reacciones se produce agua.
 
 Respecto a los enlaces formados, es *necesario de energía* para poder formar dichos enlaces, lo que es conocido como *anabolismo*, mientras que si se *rompe, se libera energía* y se conoce como *catabolismo*, y todos los *carbohidratos que se consumen* son *catalizados*.
