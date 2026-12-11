@@ -94,7 +94,7 @@ Su función es super variada (literalmente), ya que se pueden encargar del metab
 
 La forma en que se clasifican y diferencian los plastidios es por medio de su: función, contenido, actividad fotosintética y coloración:
 ##### Cloroplastos
-Similares a las mitocondrias, usan energía química para producir la energía respectiva y oxígeno, necesitando dióxido de carbono, agua y energía solar (captada por la membrana de los [^8]tilacoides); dentro del estroma sucede la transformación de la energía química. 
+Similares a las mitocondrias, usan energía química para producir la energía respectiva y oxígeno, **necesitando dióxido de carbono, agua y energía solar** (captada por la membrana de los [^8]tilacoides); dentro del estroma sucede la transformación de la energía química. 
 Los cloroplastos a su vez tienen pigmentos de clorofila que permiten la formación de la fotosíntesis.
 Por último, sirven como un almacén, guardando los productos de la fotosíntesis, como el almidón, y de paso participan en la formación de lípidos y aminoácidos.
 
