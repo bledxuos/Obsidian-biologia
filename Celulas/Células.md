@@ -97,7 +97,7 @@ La forma en que se clasifican y diferencian los plastidios es por medio de su: f
 Similares a las mitocondrias, usan energía química para producir la energía respectiva y oxígeno, **necesitando dióxido de carbono, agua y energía solar** (captada por la membrana de los [^8]tilacoides); dentro del estroma sucede la transformación de la energía química. 
 Los cloroplastos a su vez tienen pigmentos de clorofila que permiten la formación de la fotosíntesis.
 
-Estos tienen unos pigmentos fotosintéticos que son vítales para la fotosíntesis que son: *clorofila y carotenoides*. La clorofila tiene una estructura porfirinica que es parecida al de la hemoglobina, sin embargo la clorofila tiene un átomo de magnesio (Mg) en vez de uno de hierro, suelen tener una organización monomolecular en las membranas de las tilacoides.
+Estos tienen unos pigmentos fotosintéticos que son vítales para la fotosíntesis que son: *clorofila y carotenoides*. La clorofila tiene una [^10]estructura porfirinica que es parecida al de la hemoglobina, sin embargo la clorofila tiene un átomo de magnesio (Mg) en vez de uno de hierro, suelen tener una organización monomolecular en las membranas de las tilacoides.
 Por último, sirven como un almacén, guardando los productos de la fotosíntesis, como el almidón, y de paso participan en la formación de lípidos y aminoácidos.
 
 
@@ -221,3 +221,5 @@ Conformado por codones:
 [^8]: Esta es su unidad estructural.
 
 [^9]: Mit = tejido, osis = formación.
+
+[^10]: anillo orgánico macrocíclico (tetrapirrólico) compuesto por cuatro anillos pirrólicos unidos por puentes de metino. Tiene la capacidad de coordinar iones metálicos en su centro (como el hierro en el grupo hemo o el magnesio en la clorofila) y cumple funciones vitales en el transporte de oxígeno y la fotosíntesis.
