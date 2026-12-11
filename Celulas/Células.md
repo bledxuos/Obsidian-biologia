@@ -88,7 +88,7 @@ Esta la vemos directamente en las plantas; tienen casi los mismos organelos que 
 Esta es *como la membrana celular*, solo que es más rígida y rodea a la membrana celular; está formada principalmente por celulosa, pero si es para los hongos, su material principal es la quitina.
 Esta pared la vemos formarse justo después de la citocinesis.
 #### Plastidios
-Estos son organelos fundamentales presentes dentro de las C. vegetales y en las algas, una forma fácil de diferenciarles es que *tienen doble membrana* y por su habilidad de tener pigmentos liposolubles y que tienen su propio genoma, permitiendo que los plastidios se reproduzcan por división y se hereden de forma genómica.
+Estos son organelos fundamentales presentes dentro de las C. vegetales y en las algas, una forma fácil de diferenciarles es que *tienen doble membrana* y por su habilidad de tener pigmentos liposolubles,  y que tienen su propio genoma, permitiendo que los plastidios se reproduzcan por división y se hereden de forma genómica.
 
 Su función es super variada (literalmente), ya que se pueden encargar del metabolismo de la vegetal, participan en la fotosíntesis, sintetizan los carbohidratos, lípidos y proteínas o hasta pueden almacenar nutrientes. 
 
