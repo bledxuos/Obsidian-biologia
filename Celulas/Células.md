@@ -63,7 +63,7 @@ Aunque la vacuola no se fusiona con la membrana plasmática como las vesículas,
 Las vacuolas las vemos en ambas células; sin embargo, para la vegetal solo se tiene una y grande, mientras que en la animal hay varias.
 
 #### Mitocondrias
-Encargadas de generar ATP de forma aeróbica (usa oxígeno), es la que ayuda a que la célula tenga energía para poder cumplir con sus funciones necesarias o poder reproducirse.
+Encargadas de **generar ATP de forma aeróbica** (usa oxígeno), es la que ayuda a que la célula tenga energía para poder cumplir con sus funciones necesarias o poder reproducirse.
 	- Incluye su ribosoma propio. 
 	- Contiene su ADN materno, o sea, el ADN mitocondrial propio.
 	- Hay algunas células que tienen alta demanda de energía, como las C. musculares o las del hígado.
