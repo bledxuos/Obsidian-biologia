@@ -25,6 +25,7 @@ Estos son las biomoléculas que tienen CHO, las cuales son las fuentes de [^1]en
 - Disacárido: Es la unión de dos monosacáridos por medio de un enlace glicosídico:
 ![[Disacaridos]]
 En todas las reacciones se produce agua.
+
 Respecto a los enlaces formados, es *necesario de energía* para poder formar dichos enlaces, lo que es conocido como *anabolismo*, mientras que si se *rompe, se libera energía* y se conoce como *catabolismo*, y todos los *carbohidratos que se consumen* son *catalizados*.
 ### Lípidos
 Son una cadena de 4 a +24 carbonos con la característica que al inicio o final de dicha cadena hay un grupo ácido carboxílico:
