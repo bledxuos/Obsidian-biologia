@@ -90,7 +90,9 @@ Esta pared la vemos formarse justo después de la citocinesis.
 #### Plastidios
 Estos son organelos fundamentales presentes dentro de las C. vegetales y en las algas, una forma fácil de diferenciarles es que *tienen doble membrana* y por su habilidad de tener pigmentos liposolubles.
 
-Su función es super variada (literalmente), ya que se pueden encargar del metabolismo de la vegetal, participan en la fotosíntesis, sintetizan los carbohidratos, lípidos y proteínas o hasta pueden almacenar nutrientes. En otras palabras, son el: ribosoma, mitocondria
+Su función es super variada (literalmente), ya que se pueden encargar del metabolismo de la vegetal, participan en la fotosíntesis, sintetizan los carbohidratos, lípidos y proteínas o hasta pueden almacenar nutrientes. 
+
+
 ##### Cloroplastos
 Similares a las mitocondrias, usan energía química para producir la energía respectiva y oxígeno, necesitando dióxido de carbono, agua y energía solar (captada por la membrana de los [^8]tilacoides); dentro del estroma sucede la transformación de la energía química. 
 Los cloroplastos a su vez tienen pigmentos de clorofila que permiten la formación de la fotosíntesis.
