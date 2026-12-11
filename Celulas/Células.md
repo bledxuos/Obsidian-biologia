@@ -92,6 +92,7 @@ Esta es *como la membrana celular*, solo que es más rígida y rodea a la membra
 Esta pared la vemos formarse justo después de la citocinesis.
 #### Plastidios
 
+
 #### Amiloplasto
 #### Vacuolas digestivas
 Cumplen la misma función que un lisosoma.
