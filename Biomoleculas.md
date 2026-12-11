@@ -15,9 +15,9 @@ Resumidamente, el carbono es el ladrillo de una casa.
 
 ## Combinaciones
 Si se tiene una sola línea de carbonos, se le denominará "monómero":
-	- Lípidos: Estos almacenan energía, forman grasas, aceites, pueden formar hormonas o membranas celulares y su estructura es CHO.
-	- Proteínas, prótidos y polipeptídicos: Son un *conjunto de aminoácidos* sintetizados desde el ribosoma. Su función radica en el desarrollo muscular, conformación de proteínas o de contribuir en el sistema inmunológico. Su estructura es CHON.
-	- Ácidos Nucleicos: Estos también son sintetizados en los ribosomas, son los compuestos presentes en el núcleo (ADN) o los compuestos necesarios para formar proteínas (ARN). Son un grupo de nucleótidos y sus bioelementos son CHONP.
+- Lípidos: Estos almacenan energía, forman grasas, aceites, pueden formar hormonas o membranas celulares y su estructura es CHO.
+- Proteínas, prótidos y polipeptídicos: Son un *conjunto de aminoácidos* sintetizados desde el ribosoma. Su función radica en el desarrollo muscular, conformación de proteínas o de contribuir en el sistema inmunológico. Su estructura es CHON.
+- Ácidos Nucleicos: Estos también son sintetizados en los ribosomas, son los compuestos presentes en el núcleo (ADN) o los compuestos necesarios para formar proteínas (ARN). Son un grupo de nucleótidos y sus bioelementos son CHONP.
 ### Carbohidratos
 Estos son las biomoléculas que tienen CHO, las cuales son las fuentes de [^1]energía rápidas que usa la célula. Al tener solo *una unidad* de dicha biomolécula se le denomina *monosacárido*; si hay 2, *disacárido*; si hay de 3 a 8, *oligosacárido*, o si hay más de 9, *polisacárido*.
 	- Monosacárido: Se tienen 3 tipos (principales), los cuales son: Glucosa, Galactosa y Fructosa. Donde cada uno tiene casi que la misma estructura, pero cambian en su cantidad de carbonos (Fructosa 5, Glucosa y Galactosa 6) o en la posición de sus bioelementos:
