@@ -39,7 +39,7 @@ El transporte pasivo permite que las sustancias como el dióxido de carbono, el 
 En llega la famosa bomba de potasio, en la cual, las sustancias son expulsadas en contra de la gradiente (hipotónicas a hipertónicas) que por ir en contra de esa gradiente involucra el consumo de energía (ATP) que al consumirlo, son capaces de [^11]escindirlo ADP o AMP. Esto se hace por medio de bombas (de ahí su nombre), como las que llevan sodio y potasio.
 Este transporte suele verse bastante en las bacterias debido a que en sus medios, se encuentran en una baja concentración de nutrientes.
 Es común encontrar estos 3 transportadores:
-- Uniportadores:
+- Uniportadores ():
 
 La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
 A su vez, también ayuda a que se una a otras células para formar tejidos.
