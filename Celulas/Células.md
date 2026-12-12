@@ -32,7 +32,8 @@ El colesterol controla la rigidez de la pared en sí, mientras que la
 ##### Transporte de sustancias
 Esto permite el ingreso o salida de las sustancias de la célula, se tienen varios tipos de transporte que involucran ATP o no y que ocurren en la membrana celular:
 ###### Transporte pasivo o difusión
-El transporte pasivo permite que las sustancias como el dioxido de carbono, el agua y el oxígeno pasen de la zona de mayor concentración a la de menor concentración (hipertonica a hipotenoica), siendo este un proceso en favor de la gradiente que no usa energía.
+El transporte pasivo permite que las sustancias como el dioxido de carbono, el agua y el oxígeno pasen de la zona de mayor concentración a la de menor concentración (hipertonica a hipotenoica), siendo este un proceso en favor de la gradiente que no usa energía. Dichas sustancias pueden pasar a la célula por medio de 2 formas:
+1. 
 
 
 La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
