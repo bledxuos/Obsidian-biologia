@@ -113,7 +113,7 @@ Estas pueden ocupar hasta el 90% del volumen de la célula; tienen un abanico de
 Estos rodean a la vacuola vegetal, prácticamente son su membrana, estos se encargan de:
 - Regular el transporte de agua, iones y otras sustancias entre el citosol y el interior de la vacuola, a esta regulación se le denomina: sapo vacuolar o jugo vacuolar. Dando a su vez, firmeza a la célula.
 - Almacenan: Agua, Iones, Azúcares, Ácidos orgánicos, Pigmentos (los que dan colores a la planta) y desechos metabólicos o compuestos tóxicos.  
-- Regulan e
+- Regulan el pH: 
 
 
 
