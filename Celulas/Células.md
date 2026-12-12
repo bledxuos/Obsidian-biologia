@@ -34,7 +34,7 @@ Esto permite el ingreso o salida de las sustancias de la célula, se tienen vari
 ###### Transporte pasivo o difusión
 El transporte pasivo permite que las sustancias como el dióxido de carbono, el agua y el oxígeno pasen de la zona de mayor concentración a la de menor concentración (hipertónica a hipotónica), siendo este un proceso en favor de la gradiente que no usa energía. Dichas sustancias pueden pasar a la célula por medio de 2 formas:
 1. Difusión simple: Las moléculas al ser pequeñas y tener la misma propiedad que la de la membrana (apolares) permiten su fácil entrada a la célula donde haya una zona con mejor concentración. Por ejemplo: El oxígeno tiene esta característica por su importancia en la célula.
-2. Difusión facilitada: En este intervienen las proteínas que están en la membrana celular, las moléculas entrar en contacto con las proteínas y estas las dejan entrar a la célula, como si fuese un tubo. Para este transporte se ven moléculas mas grandes como la glucosa o moléculas que no son apolares u neutras.
+2. Difusión facilitada o transportadora: En este intervienen las proteínas que están en la membrana celular, las moléculas entrar en contacto con las proteínas y estas las dejan entrar a la célula, como si fuese un tubo. Para este transporte se ven moléculas mas grandes como la glucosa o moléculas que no son apolares u neutras.
 ###### Transporte Activo
 En llega la famosa bomba de potasio, en la cual, las sustancias son expulsadas en contra de la gradiente (hipotónicas a hipertónicas) que por ir en contra de esa gradiente involucra el consumo de energía (ATP). Esto se hace por medio de bombas (de ahí su nombre), como las que llevan sodio y potasio.
 
