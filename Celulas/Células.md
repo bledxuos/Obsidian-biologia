@@ -202,11 +202,11 @@ El ARN tiene lo mismo que el ADN, pero *cambia la timina por uracilo*.
  ![[Pasted image 20261205151551.png|335]]
 ## Transcripción
 Este ayuda a pasar de ADN a ARN:
-Zonas intensivas: Son zonas donde intervienen el promotor y la ARN polimerasa II, siendo la iniciación de la transcripción de la célula.
-Elongación: Con la ARN polimerasa II y el promotor, el sentido de la hebra se vuelve 3' - 3' - 5' y se agrega el uracilo por la timina.
-Terminación: La exonucleasa ayuda a expulsar el ARN, madurándolo, donde en el extremo 5' se pega un capuchón de trifosfato (capuchón), evitando que sea degradado y que el ribosoma lo detecte como ARNm, llamándose a este proceso *5 prima capping*.
-Después sucede el empalme de ARN o splicing: en este se eliminan los intrones y se unen exones por medio de un espliceosoma (complejo de proteínas).
-Y por último sucede la poliadenilación y corte, donde el último exón del ARNm agrega 100 a 200 nucleótidos de adenina para poder completar la maduración del ARNm y su posterior expulsión para enviarlo al ribosoma.
+1. Zonas intensivas: Son zonas donde intervienen el promotor y la ARN polimerasa II, siendo la iniciación de la transcripción de la célula.
+2. Elongación: Con la ARN polimerasa II y el promotor, el sentido de la hebra se vuelve 3' - 3' - 5' y se agrega el uracilo por la timina.
+3. Terminación: La exonucleasa ayuda a expulsar el ARN, madurándolo, donde en el extremo 5' se pega un capuchón de trifosfato (capuchón), evitando que sea degradado y que el ribosoma lo detecte como ARNm, llamándose a este proceso *5 prima capping*.
+4. Después sucede el empalme de ARN o splicing: en este se eliminan los intrones y se unen exones por medio de un espliceosoma (complejo de proteínas).
+5. Y por último sucede la poliadenilación y corte, donde el último exón del ARNm agrega 100 a 200 nucleótidos de adenina para poder completar la maduración del ARNm y su posterior expulsión para enviarlo al ribosoma.
 ### Código genético
 Conformado por codones:
 - Codón: Es una secuencia de 3 nucleótidos de ARNm. Como: 3' - U A C 5' con 5' A U G 3'.
