@@ -92,6 +92,7 @@ Son los biocompuestos que tienen ácidos en el núcleo, por eso son ácidos nucl
 En otras palabras, se encargan de la formación de, por ejemplo, el ADN. Siendo muy importantes para la célula y los organismos vivos.
 ![[Pasted image 20261130102221.png|220]]
 Ese es un ejemplo del ADN, donde se vería la formación de las hélices del ADN.
+
 Pero no solo está el ácido desoxirribonucleico (ADN), está el ácido ribonucleico (ARN):
 ![[Pasted image 20261130102446.png|449]]
 Más dentro del ADN, como se mencionó en [[Células#ADN]]
