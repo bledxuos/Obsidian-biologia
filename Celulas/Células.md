@@ -30,7 +30,7 @@ Este tipo de célula la vemos en el reino animal, desde insectos hasta en humano
 Esta controla la entrada y salida de moléculas orgánicas, iones, agua y oxígeno, literalmente elige quien entra y quien no. 
 El colesterol controla la rigidez de la pared en sí, mientras que la 
 ##### Transporte de sustancias
-Esto permite el ingreso o salida de las sustancias a la célula
+Esto permite el ingreso o salida de las sustancias a la célula, se tienen varios tipos de tra
 ###### Por medio de la membrana celular
 
   La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
