@@ -236,4 +236,4 @@ Conformado por codones:
 
 [^10]: anillo orgánico macrocíclico (tetrapirrólico) compuesto por cuatro anillos pirrólicos unidos por puentes de metino. Tiene la capacidad de coordinar iones metálicos en su centro (como el hierro en el grupo hemo o el magnesio en la clorofila) y cumple funciones vitales en el transporte de oxígeno y la fotosíntesis.
 
-[^11]: Es separar, descomponer, dividir, cortar, romper, etc. Al
+[^11]: Es separar, descomponer, dividir, cortar, romper algo.
