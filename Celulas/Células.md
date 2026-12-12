@@ -36,7 +36,7 @@ El transporte pasivo permite que las sustancias como el dióxido de carbono, el 
 1. Difusión simple: Las moléculas al ser pequeñas y tener la misma propiedad que la de la membrana (apolares) permiten su fácil entrada a la célula donde haya una zona con mejor concentración. Por ejemplo: El oxígeno tiene esta característica por su importancia en la célula.
 2. Difusión facilitada: En este intervienen las proteínas que están en la membrana celular, las moléculas entrar en contacto con las proteínas y estas las dejan entrar a la célula, como si fuese un tubo. Para este transporte se ven moléculas mas grandes como la glucosa o moléculas que no son apolares u neutras.
 ###### Transporte Activo
-En llega la famosa bomba de potasio, en la cual, las sustancias son expulsadas e
+En llega la famosa bomba de potasio, en la cual, las sustancias son expulsadas encontra de la gradiente ()
 
 La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
 A su vez, también ayuda a que se una a otras células para formar tejidos.
