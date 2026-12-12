@@ -27,7 +27,7 @@ Esta célula, a diferencia de la procariota, es más grande (10 $\micro$m a 30 $
 ### Célula animal
 Este tipo de célula la vemos en el reino animal, desde insectos hasta en humanos. Se caracteriza por no tener una pared de celulosa como la vegetal, pero teniendo....
 #### Membrana celular
-Esta controla la entrada y salida de moléculas orgánicas, iones, agua y oxígeno. 
+Esta controla la entrada y salida de moléculas orgánicas, iones, agua y oxígeno, literalmente elige quien entra y quien no. 
 El colesterol controla la rigidez de la pared en sí, mientras que la 
 ##### Transporte de sustancias
 Hay diferentes formas de entrar y salir de la célula:
