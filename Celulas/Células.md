@@ -213,6 +213,8 @@ Conformado por codones:
 - Anticodón: Es una secuencia de 3 bases que está en el ARNt que complementa al codón ARNm, es decir, dentro del ejemplo dado, es que va de sentido 3' a 5', pegándose al codón, ayudando a que se pegue al aminoácido (para así dar origen a la proteína).
 - Aminoácido: Es la unidad básica que conforma las proteínas, como la metionina (la del ejemplo dado AUG).
 
+---
+
 [^1]: Conocidos también como gametos.
 
 [^2]: Es aquel cromosoma que no se ha emparejado con otro cromosoma homólogo, mientras que si lo hizo (durante la subfase de la profase I) será bivalente.
