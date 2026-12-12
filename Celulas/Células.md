@@ -101,7 +101,7 @@ Estos tienen unos pigmentos fotosintéticos que son vítales para la fotosíntes
 Por último, sirven como un almacén, guardando los productos de la fotosíntesis, como el almidón, y de paso participan en la formación de lípidos y aminoácidos.
 Por su lado, los carotenoides son hidrocarburos no saturados que ayudan a la clorofila al momento de atrapar la energía lumínica. Suelen estar en las estructuras de grana, las cuales están dispersas en el estroma del cloroplasto.
 ##### Amiloplasto
-Estos son un tipo de leucoplasto (no color) que con su nombre ya nos da una pista: "amilo". Estos tipos de plastidios se encargan de almacenar, sintetizar y degradar el almidón cuando la planta lo necesita, por ejemplo: .
+Estos son un tipo de leucoplasto (no color) que con su nombre ya nos da una pista: "amilo". Estos tipos de plastidios se encargan de almacenar, sintetizar y degradar el almidón cuando la planta lo necesita, por ejemplo: degradan el almidon cuando no hay luz o en la geminación de la semilla..
 
 #### Vacuolas digestivas
 Cumplen la misma función que un lisosoma.
