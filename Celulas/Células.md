@@ -112,6 +112,7 @@ Estas pueden ocupar hasta el 90% del volumen de la célula; tienen un abanico de
 #### Tonoplastos
 Estos rodean a la vacuola vegetal, prácticamente son su membrana, estos se encargan de:
 - Regular el transporte de agua, iones y otras sustancias entre el citosol y el interior de la vacuola, a esta regulación se le denomina: sapo vacuolar o jugo vacuolar.
+- 
 
 
 
