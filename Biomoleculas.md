@@ -94,7 +94,7 @@ En otras palabras, se encargan de la formación de, por ejemplo, el ADN. Siendo 
 Ese es un ejemplo del ADN, donde se vería la formación de las hélices del ADN.
 Pero no solo está el ácido desoxirribonucleico (ADN), está el ácido ribonucleico (ARN):
 ![[Pasted image 20261130102446.png|449]]
-Más dentro del ADN, como se mencionó en ![Células]
+Más dentro del ADN, como se mencionó en [Células]
 El ADN tiene una doble hélice, que es lo mismo a bicatenaria, con 3' a 5' y de 5' a 3'. Si esta cadena está completa, será del 100%, mientras que si es una replicación semiconservativa, en ambas hélices habrá un 50% de información genética en cada una:
 ![[Pasted image 20261130103035.png|260]]
 
