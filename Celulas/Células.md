@@ -42,6 +42,7 @@ Hay diferentes formas de entrar y salir de la célula:
 	2. Difusión facilitada: Pasa por medio de un canal que está dentro de la P. celular.
 - Bomba sodio - potasio:
 	- Sabiendo que hay dos gradientes ($\downarrow$ $K^+$ y $\uparrow$ $Na^+$).
+
   La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
   A su vez, también ayuda a que se una a otras células para formar tejidos.
 
