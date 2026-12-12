@@ -41,7 +41,7 @@ Este transporte suele verse bastante en las bacterias debido a que en sus medios
 Es común encontrar estos 3 transportadores:
 - Uniportadores: Estos son proteínas que transportan las moléculas en un solo sentido a través de la membrana. O solo hacia arriba o solo hacia abajo.
 - Antiportadores ($\uparrow$$\downarrow$): También son proteínas, pero ahora permiten el paso de moléculas en ambos sentidos, ósea pueden pasar unas sustancias que van en contra de la gradiente, mientras otras van a favor de la gradiente.
-- Simportadores: Son proteínas (de nuevo) pero que ahora permiten 
+- Simportadores: Son proteínas (de nuevo) pero que ahora permiten transportar sustancias 
 
 La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
 A su vez, también ayuda a que se una a otras células para formar tejidos.
