@@ -104,7 +104,7 @@ Por su lado, los carotenoides son hidrocarburos no saturados que ayudan a la clo
 Estos son un tipo de leucoplasto (no color) que con su nombre ya nos da una pista: "amilo". Estos tipos de plastidios se encargan de almacenar, sintetizar y degradar el almidón cuando la planta lo necesita, por ejemplo: degradan el almidón cuando no hay luz o en la geminación de la semilla. 
 Estos sintetizan el almidón por medio de la glucosa que dan los cloroplastos durante la fotosíntesis y almacenan dicho almidón en forma de gránulos dentro del amiloplasto, que cuando la planta llegue a necesitar energía, degradaran estos degradaran el almidón y se transportara a las diferentes partes de la célula.
 #### Cromoplastos
-Estos son los responsables del color de las plantas y de sus frutos. Se encargan de almacenar la carotina, el licopeno y 
+Estos son los responsables del color de las plantas y de sus frutos. Se encargan de almacenar la carotina, el licopeno y violaxantina
 
 #### Vacuolas digestivas
 Cumplen la misma función que un lisosoma.
