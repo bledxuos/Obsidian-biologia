@@ -13,7 +13,7 @@ Por último, se sabe que las células también son capaces de llevar a cabo proc
 Como curiosidad, el huevo se cuenta como célula y las células humanas suelen durar en promedio de 7 a 10 años.
 # Células
 ## Célula procariota
-Del tamaño de una mitocondria (sí, superpequeñas), suele tener una forma ovalada. Este tipo de célula se diferencia de las demás células ya que *no tiene núcleo*, sino que tiene su material genético disperso. 
+Del tamaño de una mitocondria (sí, super pequeñas), suele tener una forma ovalada. Este tipo de célula se diferencia de las demás células ya que *no tiene núcleo*, sino que tiene su material genético disperso. 
 Es común verla en bacterias y es más primitiva, más pequeña ([^5]mide 0.1 $\micro$m - 5 $\micro$m) y más simple que la C. Eucariota, aunque puede tener ciertas variaciones que le permiten resistir ambientes demasiado hostiles. 
 La célula procariota tiene 2 formas de reproducción:
 1. Asexual: Por medio de fisión binaria o bipartición.
