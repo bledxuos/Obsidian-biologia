@@ -111,7 +111,7 @@ Cumplen la misma función que un lisosoma.
 Estas pueden ocupar hasta el 90% del volumen de la célula; tienen un abanico de sustancias, como: agua, nutrientes, pigmentos, enzimas o productos de desecho. 
 #### Tonoplastos
 Estos rodean a la vacuola vegetal, prácticamente son su membrana, estos se encargan de:
-- 
+- Regular el 
 
 
 
