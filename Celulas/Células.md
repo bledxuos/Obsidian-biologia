@@ -36,7 +36,7 @@ El transporte pasivo permite que las sustancias como el dióxido de carbono, el 
 1. Difusión simple: Las moléculas al ser pequeñas y tener la misma propiedad que la de la membrana (apolares) permiten su fácil entrada a la célula donde haya una zona con mejor concentración. Por ejemplo: El oxígeno tiene esta característica por su importancia en la célula.
 2. Difusión facilitada o transportadora: En este intervienen las proteínas que están en la membrana celular, las moléculas entrar en contacto con las proteínas y estas las dejan entrar a la célula, como si fuese un tubo. Para este transporte se ven moléculas mas grandes como la glucosa o moléculas que no son apolares u neutras.
 ###### Transporte Activo
-En llega la famosa bomba de potasio, en la cual, las sustancias son expulsadas en contra de la gradiente (hipotónicas a hipertónicas) que por ir en contra de esa gradiente involucra el consumo de energía (ATP) que al consumirlo, son capaces de escindirlo ADP o AMP. Esto se hace por medio de bombas (de ahí su nombre), como las que llevan sodio y potasio.
+En llega la famosa bomba de potasio, en la cual, las sustancias son expulsadas en contra de la gradiente (hipotónicas a hipertónicas) que por ir en contra de esa gradiente involucra el consumo de energía (ATP) que al consumirlo, son capaces de [^11]escindirlo ADP o AMP. Esto se hace por medio de bombas (de ahí su nombre), como las que llevan sodio y potasio.
 Este transporte suele verse bastante en las bacterias debido a que en sus medios, se encuentran en una baja concentración de nutrientes.
 
 La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
@@ -235,3 +235,5 @@ Conformado por codones:
 [^9]: Mit = tejido, osis = formación.
 
 [^10]: anillo orgánico macrocíclico (tetrapirrólico) compuesto por cuatro anillos pirrólicos unidos por puentes de metino. Tiene la capacidad de coordinar iones metálicos en su centro (como el hierro en el grupo hemo o el magnesio en la clorofila) y cumple funciones vitales en el transporte de oxígeno y la fotosíntesis.
+
+[^11]: Es separar o descomponer algo
