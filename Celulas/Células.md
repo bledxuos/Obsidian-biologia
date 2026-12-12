@@ -30,18 +30,7 @@ Este tipo de célula la vemos en el reino animal, desde insectos hasta en humano
 Esta controla la entrada y salida de moléculas orgánicas, iones, agua y oxígeno, literalmente elige quien entra y quien no. 
 El colesterol controla la rigidez de la pared en sí, mientras que la 
 ##### Transporte de sustancias
-Hay diferentes formas de entrar y salir de la célula:
-- Soluciones:
-	  1. Isotónica: Está equilibrado entre agua y solutos.
-	  2. Hipotónica: Hay una mayor cantidad de entrada de agua.
-	  3. Hipertónica: La célula tiene una mayor cantidad de solutos, deshidratando la célula.
-	  4. Pasivo: va a favor de la gradiente, donde se dirigen los solutos hacia la célula.
-	  5. Activo: Usando ATP, va encontra de la gradiente.
-- Difusiones:
-	1. Difusión simple: Entra por medio de los fosfolípidos de la P. celular.
-	2. Difusión facilitada: Pasa por medio de un canal que está dentro de la P. celular.
-- Bomba sodio - potasio:
-	- Sabiendo que hay dos gradientes ($\downarrow$ $K^+$ y $\uparrow$ $Na^+$).
+
 
   La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
   A su vez, también ayuda a que se una a otras células para formar tejidos.
