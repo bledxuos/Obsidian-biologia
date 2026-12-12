@@ -30,7 +30,7 @@ Este tipo de célula la vemos en el reino animal, desde insectos hasta en humano
 Esta controla la entrada y salida de moléculas orgánicas, iones, agua y oxígeno, literalmente elige quien entra y quien no. 
 El colesterol controla la rigidez de la pared en sí, mientras que la 
 ##### Transporte de sustancias
-Esto permite el ingreso o salida de las sustancias a la célula, se tienen varios tipos de transporte que involucran ATP o no:
+Esto permite el ingreso o salida de las sustancias a la célula, se tienen varios tipos de transporte que involucran ATP o no y que ocurr:
 ###### Por medio de 
 
 
