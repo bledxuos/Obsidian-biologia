@@ -45,7 +45,7 @@ Es común encontrar estos 3 transportadores:
   - Simportadores: Son proteínas (de nuevo) pero que ahora permiten transportar una sustancia junto a otra en un mismo sentido, suelen ser un protón ($H^+$).
     ![[Coportadores y uniportador.webp|226]]
 En relación al mismo, se tienen 2 tipos de transportes:
-1. Primario, bomba de sodio - potasio: Esta transporta todas las cargas de iones de potasio que logran entrar a la célula, moviéndolos hacia el interior de la misma, teniendo una carga negativa
+1. Primario, bomba de sodio - potasio: Esta transporta todas las cargas de iones de potasio que logran entrar a la célula, moviéndolos hacia el interior de la misma, teniendo una carga negativa y a su ve
 
 La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
 A su vez, también ayuda a que se una a otras células para formar tejidos.
