@@ -35,7 +35,7 @@ Hay diferentes formas de entrar y salir de la célula:
 	  1. Isotónica: Está equilibrado entre agua y solutos.
 	  2. Hipotónica: Hay una mayor cantidad de entrada de agua.
 	  3. Hipertónica: La célula tiene una mayor cantidad de solutos, deshidratando la célula.
-	  4. Pasivo: va a favor de la gradiente, donde se dirigen los solutos hacia la celula.
+	  4. Pasivo: va a favor de la gradiente, donde se dirigen los solutos hacia la célula.
 	  5. Activo: Usando ATP, va encontra de la gradiente
 - Difusiones:
 	1. Difusión simple: Entra por medio de los fosfolípidos de la P. celular.
