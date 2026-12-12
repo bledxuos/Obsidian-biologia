@@ -33,6 +33,7 @@ El colesterol controla la rigidez de la pared en sí, mientras que la
 Esto permite el ingreso o salida de las sustancias a la célula, se tienen varios tipos de transporte que involucran ATP o no:
 ###### Por medio de la membrana celular
 
+
   La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
   A su vez, también ayuda a que se una a otras células para formar tejidos.
 
