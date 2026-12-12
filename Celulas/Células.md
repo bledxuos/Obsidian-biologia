@@ -35,8 +35,8 @@ Esto permite el ingreso o salida de las sustancias de la célula, se tienen vari
 
 
 
-  La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
-  A su vez, también ayuda a que se una a otras células para formar tejidos.
+La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos mismos que no tienen una posición fija, de hecho pueden moverse por toda la membrana y hasta impiden que los patógenos entren dentro de la célula y le afecten..
+A su vez, también ayuda a que se una a otras células para formar tejidos.
 
 
 #### Citoplasma
