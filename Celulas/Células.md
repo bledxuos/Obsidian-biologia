@@ -32,9 +32,9 @@ El colesterol controla la rigidez de la pared en sí, mientras que la
 ##### Transporte de sustancias
 Hay diferentes formas de entrar y salir de la célula:
 - Soluciones:
-	  Isotónica: Está equilibrado entre agua y solutos.
-	  Hipotónica: Hay una mayor cantidad de entrada de agua.
-	  Hipertónica: La célula tiene una mayor cantidad de solutos, deshidratando la célula.
+	  1. Isotónica: Está equilibrado entre agua y solutos.
+	  2. Hipotónica: Hay una mayor cantidad de entrada de agua.
+	  3. Hipertónica: La célula tiene una mayor cantidad de solutos, deshidratando la célula.
 - Difusiones:
 	1. Difusión simple: Entra por medio de los fosfolípidos de la P. celular.
 	2. Difusión facilitada: Pasa por medio de un canal que está dentro de la P. celular.
