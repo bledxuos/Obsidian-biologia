@@ -40,6 +40,7 @@ En llega la famosa bomba de potasio, en la cual, las sustancias son expulsadas e
 Este transporte suele verse bastante en las bacterias debido a que en sus medios, se encuentran en una baja concentración de nutrientes.
 Es común encontrar estos 3 transportadores:
 - Uniportadores: Estos son proteínas que transportan las moléculas en un solo sentido a través de la membrana. O solo hacia arriba o solo hacia abajo.
+- Cotransportadores
 - Antiportadores ($\uparrow$$\downarrow$): También son proteínas, pero ahora permiten el paso de moléculas en ambos sentidos, ósea pueden pasar unas sustancias que van en contra de la gradiente, mientras otras van a favor de la gradiente.
 - Simportadores: Son proteínas (de nuevo) pero que ahora permiten transportar una sustancia junto a otra, suelen ser un protón ($H^+$).
 
