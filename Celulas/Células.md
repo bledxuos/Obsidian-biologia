@@ -110,7 +110,7 @@ Estos son los responsables del color de las plantas y de sus frutos. Se encargan
 Cumplen la misma función que un lisosoma.
 Estas pueden ocupar hasta el 90% del volumen de la célula; tienen un abanico de sustancias, como: agua, nutrientes, pigmentos, enzimas o productos de desecho. 
 #### Tonoplastos
-Estos rodean a la vacuola vegetal, prácticamente son su membrana 
+Estos rodean a la vacuola vegetal, prácticamente son su membrana, estas
 
 
 
