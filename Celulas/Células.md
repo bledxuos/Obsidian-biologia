@@ -43,6 +43,7 @@ Hay diferentes formas de entrar y salir de la célula:
   La pared celular está compuesta por una bicapa lipídica, tiene proteínas y carbohidratos.
   A su vez, también ayuda a que se una a otras células para formar tejidos.
 
+
 #### Citoplasma
 Estando dentro de la membrana plasmática y su envoltura nuclear, se compone de orgánulos suspendidos en el citosol, un medio gelatinoso, el citoesqueleto y varias sustancias químicas. Sostiene los organelos de la célula. 
 #### Citoesqueleto
