@@ -105,7 +105,7 @@ Por su lado, los carotenoides son hidrocarburos no saturados que ayudan a la clo
 #### Vacuolas digestivas
 Cumplen la misma función que un lisosoma.
 Estas pueden ocupar hasta el 90% del volumen de la célula; tienen un abanico de sustancias, como: agua, nutrientes, pigmentos, enzimas o productos de desecho. 
-
+#### Tonoplastos
 
 
 
