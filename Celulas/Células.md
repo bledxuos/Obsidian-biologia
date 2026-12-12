@@ -182,7 +182,7 @@ Una vez terminada la citocinesis II, se obtienen 4 células haploides (n): esper
 ![[Pasted image 20261205151359.png|387]]
 Los plásmidos se encargan de transmitir la información genética adquirida: defensa ante antibióticos, peligros, etc.
 
-# ADN
+# [[ADN]]
 Contiene toda la información genética sobre la célula y los genotipos de la persona, formándose por:
 - Adenina
 - Guanina
