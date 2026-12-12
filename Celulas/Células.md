@@ -157,6 +157,7 @@ En esta se crean *células somáticas*, es decir, células que componen al cuerp
 ![[Pasted image 20261205151716.png|338]]
 #### Meiosis
 La meiosis es exclusiva para la creación de *células sexuales o germinales* como los [^1]espermatozoides u óvulos, con carga haploide n, es decir, cada uno tiene 23 [[cromosomas]]; cada gameto tiene 23 cromosomas con el fin de que cuando se una con su gameto contrario pueda dar pie a una nueva célula diploide (2n) que dé pie a la creación de un nuevo ser.
+
 La #Meiosis produce 4 células hijas con *diferente material genético* cada una, a diferencia de la mitosis que produce 2 células iguales, con la misma información genética, además de que pasa por la interfase; mas sin embargo, al ser para la creación de gametos, la célula no tiene la disponibilidad de ir a la fase G0. 
 Durante la interfase la célula cuadruplica su ADN, quedando con 92 cromátidas y 46 cromosomas homólogos, y duplica los organelos también.
 Agregando también el hecho de que la meiosis *repite 2* veces la [fase m] de la mitosis, diferenciándose cada fase por I y II respectivamente: Fase M I y Fase M II:
