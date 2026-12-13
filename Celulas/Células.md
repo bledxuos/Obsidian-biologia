@@ -64,7 +64,7 @@ Estando pegado al R.E. Rugoso (literalmente), se encarga de traducir los ARN men
 Ayuda a **clasificar, modificar, envolver y transportar las proteínas y productos del R.E. liso**. Cuando se empaquetan y salen del aparato se verán en bolitas pequeñas secretadas por el aparato de Golgi; en otras palabras, es el que clasifica las cosas y las empaca.
 Este organelo es importante ya que sin él, las células no podrían digerir los alimentos o tampoco habría defensas por la falta de los lisosomas, puesto que también produce lisosomas; tampoco habría fuerza o energía para tu cuerpo.
 #### Lisosomas
-Siendo el estómago de la célula, ayudan a digerir las sustancias que entran a la célula, digieren células enteras (autólisis), ayudan a digerir los orgánulos deteriorados de la célula (autofagia) y digestión extracelular.
+Siendo el estómago de la célula, **ayudan a digerir las sustancias que entran a la célula**, digieren células enteras (autólisis), ayudan a digerir los orgánulos deteriorados de la célula (autofagia) y digestión extracelular.
 Es decir, este organelo es el que se encarga de tener a los demás órganos nuevos y en forma; los que ya están quedando obsoletos o dañados los consume ([^7]fagocitosis) y recicla.
 #### Vesículas y vacuolas
 Aunque la vacuola no se fusiona con la membrana plasmática como las vesículas, ayudan a almacenar y transportar sustancias que estén entrando o saliendo de la célula; en el caso de la vesícula, se fusiona con la pared celular para poder sacar las sustancias a eliminar (excretar).
